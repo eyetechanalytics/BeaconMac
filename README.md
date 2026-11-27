@@ -6,10 +6,10 @@ BeaconMac is a free macOS keyboard shortcut reference app from EyeTech Analytics
 
 ## Download
 
-Get it from the [latest release](https://github.com/eyetechanalytics/BeaconMac/releases/latest) or from [eyetechanalytics.com](https://eyetechanalytics.com/projects/).
+Download from this repository or from [eyetechanalytics.com](https://eyetechanalytics.com/projects/):
 
-- **BeaconMac.dmg**: open it, then drag BeaconMac to Applications, or run the installer inside it.
-- **BeaconMac.pkg**: the installer on its own. It puts BeaconMac in Applications and opens it.
+- [BeaconMac.dmg](https://github.com/eyetechanalytics/BeaconMac/raw/main/BeaconMac.dmg): open it, then drag BeaconMac to Applications, or run the installer inside it.
+- [BeaconMac.pkg](https://github.com/eyetechanalytics/BeaconMac/raw/main/BeaconMac.pkg): the installer on its own. It puts BeaconMac in Applications and opens it.
 
 Both are signed and notarized, so macOS opens them without a security warning.
 
@@ -40,11 +40,11 @@ Guides cover macOS and its built-in apps, Microsoft Office for Mac and Office 36
 - The Contact guide and About box list the EyeTech Analytics main office number.
 - The update check and update alert point to the right download.
 
-See the [release notes](https://github.com/eyetechanalytics/BeaconMac/releases/tag/v1.0.1) for details.
+The full list is in CHANGELOG.md inside BeaconMac.zip.
 
 ## Source code
 
-`BeaconMac.zip` holds the full Swift source for this version, with build instructions in its README. Building needs Xcode Command Line Tools on a Mac with Apple silicon.
+[BeaconMac.zip](https://github.com/eyetechanalytics/BeaconMac/raw/main/BeaconMac.zip) holds the full Swift source for this version, with build instructions in its README. Building needs Xcode Command Line Tools on a Mac with Apple silicon.
 
 ## Support
 
